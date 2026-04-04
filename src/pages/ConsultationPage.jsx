@@ -292,7 +292,7 @@ const ConsultationPage = () => {
           <div className="cslt-cosmos-ring cslt-cosmos-ring-3"></div>
         </div>
         <img
-          src="src/assets/images/zodiac-sign.png"
+          src="/src/assets/images/zodiac-sign.png"
           alt=""
           className="cslt-zodiac-spin"
         />

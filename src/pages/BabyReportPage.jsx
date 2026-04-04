@@ -61,8 +61,8 @@ const BabyReportPage = () => {
 
       {/* Section 2 — Why Name Matters */}
       <section className="wb-why2 strip-top strip-position white-strip">
-        <img src="src/assets/images/zodiac-sign.png" alt="" className="wb-why2-zodiac wb-why2-zodiac-l" />
-        <img src="src/assets/images/zodiac-sign.png" alt="" className="wb-why2-zodiac wb-why2-zodiac-r" />
+        <img src="/src/assets/images/zodiac-sign.png" alt="" className="wb-why2-zodiac wb-why2-zodiac-l" />
+        <img src="/src/assets/images/zodiac-sign.png" alt="" className="wb-why2-zodiac wb-why2-zodiac-r" />
         <div className="container position-relative">
           <div className="row align-items-center">
             <div className="col-lg-5">
@@ -142,7 +142,7 @@ const BabyReportPage = () => {
             <div className="col-lg-6 mb-4 mb-lg-0 text-center">
               <div className="about-img-outer">
                 <img
-                  src="src/assets/images/surbhi-about-img.png"
+                  src="/src/assets/images/surbhi-about-img.png"
                   alt="Surbhi Gupta"
                   className="img-fluid about-image"
                 />

@@ -11,7 +11,7 @@ const Footer = () => {
             <div className="footer-widget">
               <div className="footer-logo">
                 <Link className="navbar-brand" to="/">
-                  <img src="src/assets/images/surbhi-logo.png" alt="Surabhi" />
+                  <img src="/src/assets/images/surbhi-logo.png" alt="Surabhi" />
                 </Link>
               </div>
               <p>
@@ -77,7 +77,7 @@ const Footer = () => {
               </ul>
             </div>
             <div className="surbhi-signature">
-              <img src="src/assets/images/surbhi-signature.png" alt="Surbhi Signature" className='img-fluid mt-4' />
+              <img src="/src/assets/images/surbhi-signature.png" alt="Surbhi Signature" className='img-fluid mt-4' />
             </div>
           </div>
         </div>

@@ -137,10 +137,10 @@ const HomePage = () => {
                   autoPlay 
                   muted 
                   loop
-                  poster="src/assets/images/video-poster.jpg"
+                  poster="/src/assets/images/video-poster.jpg"
                   className="video-player"
                 >
-                  <source src="src/assets/video/astrologer-surbhi-gupta.mp4" type="video/mp4" />
+                  <source src="/src/assets/video/astrologer-surbhi-gupta.mp4" type="video/mp4" />
                   Your browser does not support the video tag.
                 </video>
               </div>
