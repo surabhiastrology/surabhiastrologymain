@@ -51,8 +51,6 @@ const ConsultationPopup = () => {
 
           <Link
             to="/consultation"
-            target="_blank"
-            rel="noopener noreferrer"
             className="consult-popup-btn"
           >
             Book Consultation Now
