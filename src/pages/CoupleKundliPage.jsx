@@ -144,7 +144,7 @@ const CoupleKundliPage = () => {
                 <div className="kl-plan-delivery">
                   <i className="fab fa-whatsapp"></i> WhatsApp &nbsp;&nbsp; <i className="fas fa-envelope"></i> Email
                 </div>
-                <a href="https://wa.me/message/KBWV25C7LJRYP1" target="_blank" rel="noopener noreferrer" className="kl-plan-btn">
+                <a href="https://wa.me/919251151330" target="_blank" rel="noopener noreferrer" className="kl-plan-btn">
                   Order Now <i className="fas fa-arrow-right"></i>
                 </a>
               </div>
@@ -167,7 +167,7 @@ const CoupleKundliPage = () => {
                   <li><i className="fas fa-check"></i> Couple Kundli Match Making Report</li>
                   <li><i className="fas fa-check"></i> WhatsApp Chat for 1 Personal Question</li>
                 </ul>
-                <a href="https://wa.me/message/KBWV25C7LJRYP1" target="_blank" rel="noopener noreferrer" className="kl-plan-btn">
+                <a href="https://wa.me/919251151330" target="_blank" rel="noopener noreferrer" className="kl-plan-btn">
                   Order Now <i className="fas fa-arrow-right"></i>
                 </a>
               </div>
@@ -190,7 +190,7 @@ const CoupleKundliPage = () => {
                   <li><i className="fas fa-check"></i> Couple Kundli Match Making Report</li>
                   <li><i className="fas fa-check"></i> On-Call Consultation</li>
                 </ul>
-                <a href="https://wa.me/message/KBWV25C7LJRYP1" target="_blank" rel="noopener noreferrer" className="kl-plan-btn gold">
+                <a href="https://wa.me/919251151330" target="_blank" rel="noopener noreferrer" className="kl-plan-btn gold">
                   Order Now <i className="fas fa-arrow-right"></i>
                 </a>
               </div>
@@ -213,7 +213,7 @@ const CoupleKundliPage = () => {
                   <li><i className="fas fa-check"></i> 45-Minute Call Consultation</li>
                   <li><i className="fas fa-check"></i> Direct guidance from Surbhi Gupta</li>
                 </ul>
-                <a href="https://wa.me/message/KBWV25C7LJRYP1" target="_blank" rel="noopener noreferrer" className="kl-plan-btn gold">
+                <a href="https://wa.me/919251151330" target="_blank" rel="noopener noreferrer" className="kl-plan-btn gold">
                   Book Now <i className="fas fa-arrow-right"></i>
                 </a>
               </div>

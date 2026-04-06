@@ -194,7 +194,7 @@ const NumerologyReportPage = () => {
                   <li><i className="fas fa-check"></i> Compatibility with birth numbers</li>
                   <li><i className="fas fa-check"></i> Insights about career, luck & relationships</li>
                 </ul>
-                <a href="https://wa.me/message/KBWV25C7LJRYP1" target="_blank" rel="noopener noreferrer" className="kl-plan-btn">
+                <a href="https://wa.me/919251151330" target="_blank" rel="noopener noreferrer" className="kl-plan-btn">
                   Order Now <i className="fas fa-arrow-right"></i>
                 </a>
               </div>
@@ -219,7 +219,7 @@ const NumerologyReportPage = () => {
                   <li><i className="fas fa-check"></i> 2–3 corrected name suggestions</li>
                   <li><i className="fas fa-check"></i> Explanation of each correction</li>
                 </ul>
-                <a href="https://wa.me/message/KBWV25C7LJRYP1" target="_blank" rel="noopener noreferrer" className="kl-plan-btn">
+                <a href="https://wa.me/919251151330" target="_blank" rel="noopener noreferrer" className="kl-plan-btn">
                   Order Now <i className="fas fa-arrow-right"></i>
                 </a>
               </div>
@@ -244,7 +244,7 @@ const NumerologyReportPage = () => {
                   <li><i className="fas fa-check"></i> Corrected name suggestions</li>
                   <li><i className="fas fa-check"></i> 30-Minute Personal Call Consultation</li>
                 </ul>
-                <a href="https://wa.me/message/KBWV25C7LJRYP1" target="_blank" rel="noopener noreferrer" className="kl-plan-btn gold">
+                <a href="https://wa.me/919251151330" target="_blank" rel="noopener noreferrer" className="kl-plan-btn gold">
                   Order Now <i className="fas fa-arrow-right"></i>
                 </a>
               </div>

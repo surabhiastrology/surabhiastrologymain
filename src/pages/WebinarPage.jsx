@@ -21,7 +21,7 @@ const WebinarPage = () => {
                 <h1 className="cslt-hero-title">Surabhi Kundli Wisdom Webinar</h1>
                 <p className="cslt-hero-sub">Learn to understand your Kundli and life's hidden patterns with Surbhi Gupta</p>
                 <a
-                  href="https://wa.me/message/KBWV25C7LJRYP1"
+                  href="https://wa.me/919251151330"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="cslt-hero-btn"
@@ -62,7 +62,7 @@ const WebinarPage = () => {
               <p className="mb-4">
                 In this session, Surbhi Gupta will guide you through the fundamentals of Kundli interpretation in a simple and practical way.
               </p>
-              <a href="https://wa.me/message/KBWV25C7LJRYP1" target="_blank" rel="noopener noreferrer" className="kl-intro-btn">
+              <a href="https://wa.me/919251151330" target="_blank" rel="noopener noreferrer" className="kl-intro-btn">
                 <i className="fas fa-video"></i> Register Now <i className="fas fa-arrow-right"></i>
               </a>
             </div>
@@ -245,7 +245,7 @@ const WebinarPage = () => {
                 <p>To maintain the quality of the learning experience, limited seats are available for this webinar.</p>
                 <p className="wb-cta-note"><i className="fas fa-check-circle"></i> Participants will receive confirmation and joining details on WhatsApp after registration.</p>
                 <a
-                  href="https://wa.me/message/KBWV25C7LJRYP1"
+                  href="https://wa.me/919251151330"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="wb-cta-btn"
@@ -269,7 +269,7 @@ const WebinarPage = () => {
           </div>
           <p className="kl-cta-golden">Join the Surbhi Kundli Wisdom Webinar</p>
           <a
-            href="https://wa.me/message/KBWV25C7LJRYP1"
+            href="https://wa.me/919251151330"
             target="_blank"
             rel="noopener noreferrer"
             className="kl-cta-btn"

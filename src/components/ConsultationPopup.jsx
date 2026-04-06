@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 
 const ConsultationPopup = () => {
   const [show, setShow] = useState(false);
@@ -48,15 +49,15 @@ const ConsultationPopup = () => {
             </div>
           </div>
 
-          <a
-            href="https://wa.me/919251151330"
+          <Link
+            to="/consultation"
             target="_blank"
             rel="noopener noreferrer"
             className="consult-popup-btn"
           >
             Book Consultation Now
             <i className="fas fa-arrow-right"></i>
-          </a>
+          </Link>
         </div>
       </div>
     </div>

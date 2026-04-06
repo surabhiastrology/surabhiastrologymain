@@ -143,7 +143,7 @@ const ConsultationPage = () => {
                 </div>
               </div>
               <a
-                href="https://wa.me/message/KBWV25C7LJRYP1"
+                href="https://wa.me/919251151330"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="cslt-ov-box-btn"
@@ -195,7 +195,7 @@ const ConsultationPage = () => {
                 </div>
               </div>
               <a
-                href="https://wa.me/message/KBWV25C7LJRYP1"
+                href="https://wa.me/919251151330"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="cslt-ov-box-btn gold"
@@ -430,7 +430,7 @@ const ConsultationPage = () => {
                   </li>
                 </ul>
                 <a
-                  href="https://wa.me/message/KBWV25C7LJRYP1"
+                  href="https://wa.me/919251151330"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="cslt-plan-btn"
@@ -494,7 +494,7 @@ const ConsultationPage = () => {
                   </li>
                 </ul>
                 <a
-                  href="https://wa.me/message/KBWV25C7LJRYP1"
+                  href="https://wa.me/919251151330"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="cslt-plan-btn"
@@ -559,7 +559,7 @@ const ConsultationPage = () => {
                   </li>
                 </ul>
                 <a
-                  href="https://wa.me/message/KBWV25C7LJRYP1"
+                  href="https://wa.me/919251151330"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="cslt-plan-btn premium"

@@ -1,21 +1,9 @@
-import React, { useEffect, useRef } from 'react';
+import React from 'react';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import TestimonialsSection from '../components/TestimonialsSection';
 
 const KundliPage = () => {
-  const razorpayRef = useRef(null);
-
-  useEffect(() => {
-    if (razorpayRef.current) {
-      razorpayRef.current.innerHTML = '';
-      const script = document.createElement('script');
-      script.src = 'https://checkout.razorpay.com/v1/payment-button.js';
-      script.setAttribute('data-payment_button_id', 'pl_SWdEari4I8SbbF');
-      script.async = true;
-      razorpayRef.current.appendChild(script);
-    }
-  }, []);
 
   return (
     <>
@@ -148,7 +136,7 @@ const KundliPage = () => {
                 <div className="kl-plan-delivery">
                   <i className="fab fa-whatsapp"></i> WhatsApp &nbsp;&nbsp; <i className="fas fa-envelope"></i> Email
                 </div>
-                <a href="https://wa.me/message/KBWV25C7LJRYP1" target="_blank" rel="noopener noreferrer" className="kl-plan-btn">
+                <a href="https://wa.me/919251151330" target="_blank" rel="noopener noreferrer" className="kl-plan-btn">
                   Order Now <i className="fas fa-arrow-right"></i>
                 </a>
               </div>
@@ -171,7 +159,9 @@ const KundliPage = () => {
                   <li><i className="fas fa-check"></i> 10-Year Prediction Report</li>
                   <li><i className="fas fa-check"></i> WhatsApp Chat for 1 Personal Question</li>
                 </ul>
-                <form className="kl-razorpay-wrap" ref={razorpayRef}></form>
+                <a href="https://wa.me/919251151330" target="_blank" rel="noopener noreferrer" className="kl-plan-btn">
+                  Order Now <i className="fas fa-arrow-right"></i>
+                </a>
               </div>
             </div>
 
@@ -193,7 +183,7 @@ const KundliPage = () => {
                   <li><i className="fas fa-check"></i> WhatsApp Chat for 1 Personal Question</li>
                   <li><i className="fas fa-check"></i> 30-Minute Call Consultation</li>
                 </ul>
-                <a href="https://wa.me/message/KBWV25C7LJRYP1" target="_blank" rel="noopener noreferrer" className="kl-plan-btn gold">
+                <a href="https://wa.me/919251151330" target="_blank" rel="noopener noreferrer" className="kl-plan-btn gold">
                   Order Now <i className="fas fa-arrow-right"></i>
                 </a>
               </div>

@@ -197,7 +197,7 @@ const BabyReportPage = () => {
                 <div className="kl-plan-delivery">
                   <i className="fab fa-whatsapp"></i> WhatsApp &nbsp;&nbsp; <i className="fas fa-envelope"></i> Email
                 </div>
-                <a href="https://wa.me/message/KBWV25C7LJRYP1" target="_blank" rel="noopener noreferrer" className="kl-plan-btn">
+                <a href="https://wa.me/919251151330" target="_blank" rel="noopener noreferrer" className="kl-plan-btn">
                   Order Now <i className="fas fa-arrow-right"></i>
                 </a>
               </div>
@@ -221,7 +221,7 @@ const BabyReportPage = () => {
                   <li><i className="fas fa-check"></i> Baby name suggestions (astrology & numerology)</li>
                   <li><i className="fas fa-check"></i> WhatsApp chat for 1 personal question</li>
                 </ul>
-                <a href="https://wa.me/message/KBWV25C7LJRYP1" target="_blank" rel="noopener noreferrer" className="kl-plan-btn">
+                <a href="https://wa.me/919251151330" target="_blank" rel="noopener noreferrer" className="kl-plan-btn">
                   Order Now <i className="fas fa-arrow-right"></i>
                 </a>
               </div>
@@ -246,7 +246,7 @@ const BabyReportPage = () => {
                   <li><i className="fas fa-check"></i> 30-Minute Call Consultation</li>
                   <li><i className="fas fa-check"></i> 30-Year Future Prediction for the Baby</li>
                 </ul>
-                <a href="https://wa.me/message/KBWV25C7LJRYP1" target="_blank" rel="noopener noreferrer" className="kl-plan-btn gold">
+                <a href="https://wa.me/919251151330" target="_blank" rel="noopener noreferrer" className="kl-plan-btn gold">
                   Order Now <i className="fas fa-arrow-right"></i>
                 </a>
               </div>

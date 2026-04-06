@@ -25,7 +25,7 @@ const GemstonePage = () => {
                   by Vedic Astrology
                 </p>
                 <a
-                  href="https://wa.me/message/KBWV25C7LJRYP1"
+                  href="https://wa.me/919251151330"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="cslt-hero-btn"
@@ -76,7 +76,7 @@ const GemstonePage = () => {
                   </strong>
                 </p>
                 <a
-                  href="https://wa.me/message/KBWV25C7LJRYP1"
+                  href="https://wa.me/919251151330"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="kl-author-btn"
@@ -422,7 +422,7 @@ const GemstonePage = () => {
             Wear the gemstone that aligns with your destiny.
           </p>
           <a
-            href="https://wa.me/message/KBWV25C7LJRYP1"
+            href="https://wa.me/919251151330"
             target="_blank"
             rel="noopener noreferrer"
             className="kl-cta-btn"
