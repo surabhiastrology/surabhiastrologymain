@@ -10,14 +10,14 @@ import Footer from '../components/Footer';
 const AwardsPage = () => {
 
   const images = [
-    "/src/assets/images/awards/aw-1.jpg",
-    "/src/assets/images/awards/aw2.jpg",
-    "/src/assets/images/awards/aw3.jpg",
-    "/src/assets/images/awards/aw9.jpg",
-    "/src/assets/images/awards/aw10.jpg",
-    "/src/assets/images/awards/aw12.jpg",
-    "/src/assets/images/awards/aw13.jpg",
-    "/src/assets/images/awards/aw14.jpg",
+    "/assets/images/awards/aw-1.jpg",
+    "/assets/images/awards/aw2.jpg",
+    "/assets/images/awards/aw3.jpg",
+    "/assets/images/awards/aw9.jpg",
+    "/assets/images/awards/aw10.jpg",
+    "/assets/images/awards/aw12.jpg",
+    "/assets/images/awards/aw13.jpg",
+    "/assets/images/awards/aw14.jpg",
   ];
 
   const [open, setOpen] = useState(false);

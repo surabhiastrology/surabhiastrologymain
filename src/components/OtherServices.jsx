@@ -44,7 +44,7 @@ const OtherServicesSection = () => {
       buttonText: "Learn More",
       iconClass: "fas fa-shapes",
       linkUrl: "/pyramid-therapy",
-      iconSrc: "src/assets/images/services/consultation-icon.png"
+      iconSrc: "/assets/images/services/consultation-icon.png"
     }
 
   ];

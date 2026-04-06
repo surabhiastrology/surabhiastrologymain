@@ -41,7 +41,7 @@ const WebinarPage = () => {
             <div className="col-lg-6 mb-4 mb-lg-0 text-center">
               <div className="about-img-outer">
                 <img
-                  src="/src/assets/images/surbhi-about-img.png"
+                  src="/assets/images/surbhi-about-img.png"
                   alt="Surbhi Kundli Wisdom Webinar"
                   className="img-fluid about-image"
                 />
@@ -72,8 +72,8 @@ const WebinarPage = () => {
 
       {/* Section 2 — Why This Webinar */}
       <section className="wb-why2 strip-top strip-position white-strip">
-        <img src="/src/assets/images/zodiac-sign.png" alt="" className="wb-why2-zodiac wb-why2-zodiac-l" />
-        <img src="/src/assets/images/zodiac-sign.png" alt="" className="wb-why2-zodiac wb-why2-zodiac-r" />
+        <img src="/assets/images/zodiac-sign.png" alt="" className="wb-why2-zodiac wb-why2-zodiac-l" />
+        <img src="/assets/images/zodiac-sign.png" alt="" className="wb-why2-zodiac wb-why2-zodiac-r" />
         <div className="container position-relative">
           <div className="row align-items-center">
             <div className="col-lg-5">

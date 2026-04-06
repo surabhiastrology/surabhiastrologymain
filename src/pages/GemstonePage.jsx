@@ -93,12 +93,12 @@ const GemstonePage = () => {
       {/* Section 2 — Why Gemstones Matter */}
       <section className="gm-matter strip-top strip-position white-strip">
         <img
-          src="/src/assets/images/zodiac-sign.png"
+          src="/assets/images/zodiac-sign.png"
           alt=""
           className="wb-why2-zodiac wb-why2-zodiac-l"
         />
         <img
-          src="/src/assets/images/zodiac-sign.png"
+          src="/assets/images/zodiac-sign.png"
           alt=""
           className="wb-why2-zodiac wb-why2-zodiac-r"
         />
@@ -231,7 +231,7 @@ const GemstonePage = () => {
                 <div className="gm-stone-img-wrap">
                   <div className="gm-stone-glow"></div>
                   <img
-                    src={`src/assets/images/gemstone/${stone.img}`}
+                    src={`/assets/images/gemstone/${stone.img}`}
                     alt={stone.name}
                     className="gm-stone-img"
                   />

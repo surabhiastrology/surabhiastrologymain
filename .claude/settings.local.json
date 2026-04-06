@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp -r \"c:/Vishnu/React/Surabhi/src/assets/images\" \"c:/Vishnu/React/Surabhi/public/assets/images\")",
+      "Bash(cp -r \"c:/Vishnu/React/Surabhi/src/assets/video\" \"c:/Vishnu/React/Surabhi/public/assets/video\")"
+    ]
+  }
+}

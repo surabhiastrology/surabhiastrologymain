@@ -83,7 +83,7 @@ const AboutPage = () => {
             <div className="col-lg-5 mb-4 mb-lg-0 text-center">
               <div className='about-img-outer'>
               <img 
-                src="src\assets\images\surbhi-about-img.png" 
+                src="/assets/images/surbhi-about-img.png" 
                 alt="About Us" 
                 className="img-fluid about-image"
               />

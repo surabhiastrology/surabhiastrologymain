@@ -684,7 +684,7 @@
   }
   .hero-section.hero-section-4,
   .hero-section.hero-section-5 {
-    background-image: url("/src/assets/images/hero-section-4-mobile.jpg");
+    background-image: url("../images/hero-section-4-mobile.jpg");
     background-repeat: no-repeat;
     padding-block-start: 670px;
     background-position: 0px -100px;
@@ -710,7 +710,7 @@
     flex: 0 0 160px;
   }
   .hero-section.hero-section-6 {
-    background-image: url("/src/assets/images/hero-section-6-mobile.jpg");
+    background-image: url("../images/hero-section-6-mobile.jpg");
     background-position: center top;
     padding-block-start: 680px;
     padding-block-end: 60px;
@@ -1287,8 +1287,9 @@
     padding-block-start: 470px;
   }
   .modi-premium-wrapper {
-    padding-block-start: 190px;
-  }
+    background: url(../images/modi-prediction-bg-mobile-lite.jpg) top/cover;
+    padding-block-start: 300px;
+}
   .modi-badge {
     margin-bottom: 40px;
   }
@@ -1626,7 +1627,6 @@
     margin-block-end: 20px !important;
   }
   .modi-premium-wrapper {
-    padding-block-start: 20px;
     position: relative;
   }
   .modi-premium-wrapper::before {
@@ -1848,7 +1848,7 @@
     padding: 60px 0 40px;
 }
 .modi-premium-wrapper {
-    padding: 20px;
+    padding: 210px 20px 40px;
 }
 .whatsapp-section {
     padding: 50px 0 40px;

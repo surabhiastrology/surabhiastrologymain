@@ -137,10 +137,10 @@ const HomePage = () => {
                   autoPlay 
                   muted 
                   loop
-                  poster="/src/assets/images/video-poster.jpg"
+                  poster="/assets/images/video-poster.jpg"
                   className="video-player"
                 >
-                  <source src="/src/assets/video/astrologer-surbhi-gupta.mp4" type="video/mp4" />
+                  <source src="/assets/video/astrologer-surbhi-gupta.mp4" type="video/mp4" />
                   Your browser does not support the video tag.
                 </video>
               </div>
@@ -157,7 +157,7 @@ const HomePage = () => {
             <div className="col-lg-5 mb-4 mb-lg-0 text-center">
               <div className='about-img-outer'>
                 <img
-                  src="src\assets\images\surbhi-about-img.png"
+                  src="/assets/images/surbhi-about-img.png"
                   alt="About Us"
                   className="img-fluid about-image"
                 />
@@ -205,6 +205,9 @@ const HomePage = () => {
 
       {/* Celebrity Swiper Slider */}
       <CelebritySlider />
+
+       {/* Services Section */}
+      <ServicesSection />
 
       {/* Narendra Modi Premium Section */}
       <section className="modi-premium-section">
@@ -284,9 +287,6 @@ const HomePage = () => {
           </div>
         </div>
       </section>
-
-      {/* Services Section */}
-      <ServicesSection />
 
       {/* Other Services Section */}
       <OtherServicesSection />

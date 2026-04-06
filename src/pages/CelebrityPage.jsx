@@ -10,19 +10,19 @@ import Footer from '../components/Footer';
 const CelebrityPage = () => {
 
   const images = [
-    "/src/assets/images/celebrities/celeb-1.png",
-    "/src/assets/images/celebrities/celeb-2.png",
-    "/src/assets/images/celebrities/celeb-3.png",
-    "/src/assets/images/celebrities/celeb-4.png",
-    "/src/assets/images/celebrities/celeb-5.jpg",
-    "/src/assets/images/celebrities/celeb-6.jpg",
-    "/src/assets/images/celebrities/celeb-7.jpeg",
-    "/src/assets/images/celebrities/celeb-8.jpeg",
-    "/src/assets/images/celebrities/celeb-9.jpeg",
-    "/src/assets/images/celebrities/celeb-10.jpeg",
-    "/src/assets/images/celebrities/celeb-11.jpeg",
-    "/src/assets/images/celebrities/celeb-12.jpeg",
-    "/src/assets/images/celebrities/celeb-13.jpeg",
+    "/assets/images/celebrities/celeb-1.png",
+    "/assets/images/celebrities/celeb-2.png",
+    "/assets/images/celebrities/celeb-3.png",
+    "/assets/images/celebrities/celeb-4.png",
+    "/assets/images/celebrities/celeb-5.jpg",
+    "/assets/images/celebrities/celeb-6.jpg",
+    "/assets/images/celebrities/celeb-7.jpeg",
+    "/assets/images/celebrities/celeb-8.jpeg",
+    "/assets/images/celebrities/celeb-9.jpeg",
+    "/assets/images/celebrities/celeb-10.jpeg",
+    "/assets/images/celebrities/celeb-11.jpeg",
+    "/assets/images/celebrities/celeb-12.jpeg",
+    "/assets/images/celebrities/celeb-13.jpeg",
   ];
 
   const [open, setOpen] = useState(false);

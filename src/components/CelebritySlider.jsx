@@ -39,7 +39,7 @@ const CelebritySlider = () => {
           <SwiperSlide key={index} style={{ width: 'auto' }}>
             <div className="celebrity-item">
               <img
-                src={`/src/assets/images/celebrities/${celebrity.image}`}
+                src={`/assets/images/celebrities/${celebrity.image}`}
                 alt={celebrity.name}
                 className="celebrity-image"
               />

@@ -19,7 +19,7 @@ const Header = () => {
       <nav className="navbar navbar-expand-lg navbar-light">
         <div className="container">
           <NavLink className="navbar-brand" to="/">
-            <img src="/src/assets/images/surbhi-logo.png" alt="Surbhi Gupta" />
+            <img src="/assets/images/surbhi-logo.png" alt="Surbhi Gupta" />
           </NavLink>
 
           <button

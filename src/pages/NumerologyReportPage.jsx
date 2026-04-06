@@ -40,7 +40,7 @@ const NumerologyReportPage = () => {
             <div className="col-lg-6 mb-4 mb-lg-0 text-center">
               <div className="about-img-outer">
                 <img
-                  src="/src/assets/images/surbhi-about-img.png"
+                  src="/assets/images/surbhi-about-img.png"
                   alt="Surabhi Name Numerology"
                   className="img-fluid about-image"
                 />
