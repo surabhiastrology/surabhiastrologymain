@@ -7,7 +7,7 @@ const GalleryPage = () => {
     {
       title: 'Predictions',
       description: 'Explore remarkable moments from consultation sessions, live prediction events, and media appearances where cosmic insights were shared with thousands of seekers.',
-      image: '/assets/images/predictions/p-1.jpg',
+      image: '/assets/images/predictions/usa-president-prediction-2016.jpg',
       link: '/predictions',
       label: 'View Predictions',
     },
