@@ -114,7 +114,7 @@ const ServicesSection = () => {
         <h2 className="services-title head-title mb-5">OUR SERVICES</h2>
         <div className="services-grid">
           {services.map((service, index) => (
-            <div key={index} className="service-card">
+            <Link key={index} className="service-card" to={service.buttonUrl}>
               <div className="service-icon">
                 <img src={service.iconSrc} alt={service.title} width="48" height="48" />
               </div>
@@ -125,7 +125,7 @@ const ServicesSection = () => {
               <Link to={service.buttonUrl} className="service-button">
                 {service.buttonText}
               </Link>
-            </div>
+            </Link>
           ))}
         </div>
       </div>

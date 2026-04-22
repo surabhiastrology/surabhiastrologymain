@@ -28,6 +28,7 @@ import ScrollToTop from './components/ScrollToTop';
 import ScrollReveal from './components/ScrollReveal';
 import './assets/css/style.css';
 import './assets/css/responsive.css';
+import './assets/js/bootstrap.bundle.min.js';
 
 function App() {
   return (
