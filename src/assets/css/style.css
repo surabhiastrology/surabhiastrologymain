@@ -1390,23 +1390,35 @@ section.gallery-section {
 }
 
 .close-btn {
-    position: absolute;
-    top: 40px;
-    right: 20px;
-    font-size: 40px;
-    line-height: 1;
-    background: none;
-    border: none;
-    color: #000;
-    background-color: #fff;
-    cursor: pointer;
-    z-index: 1051;
-    padding: 15px;
-    width: 45px;
-    height: 45px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  background: rgba(20, 10, 2, 0.9);
+  color: #fff;
+  font-size: 36px;
+  line-height: 1;
+  cursor: pointer;
+  z-index: 1100;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.close-btn:hover,
+.close-btn:focus-visible {
+  background: var(--accent-color, #c9a84c);
+  transform: scale(1.06);
+}
+
+.close-btn:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
 }
 
 /* Explore More Section */

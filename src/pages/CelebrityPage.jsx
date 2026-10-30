@@ -71,8 +71,16 @@ const CelebrityPage = () => {
           </div>
 
           {open && (
-            <div className="lightbox">
-              <button className="close-btn" onClick={() => setOpen(false)}>×</button>
+            <div
+              className="lightbox"
+              role="dialog"
+              aria-modal="true"
+              aria-label="Celebrity image viewer"
+              onClick={(event) => {
+                if (event.target === event.currentTarget) setOpen(false);
+              }}
+            >
+              <button className="close-btn" type="button" aria-label="Close image viewer" onClick={() => setOpen(false)}>×</button>
               <Swiper
                 modules={[Navigation]}
                 navigation

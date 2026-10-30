@@ -111,9 +111,17 @@ const PredictionPage = () => {
         </div>
 
         {open && (
-          <div className="lightbox">
+          <div
+            className="lightbox"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Prediction image viewer"
+            onClick={(event) => {
+              if (event.target === event.currentTarget) setOpen(false);
+            }}
+          >
 
-            <button className="close-btn" onClick={() => setOpen(false)}>
+            <button className="close-btn" type="button" aria-label="Close image viewer" onClick={() => setOpen(false)}>
               ×
             </button>
 
