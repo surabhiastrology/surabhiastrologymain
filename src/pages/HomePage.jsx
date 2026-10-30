@@ -78,7 +78,7 @@ const HomePage = () => {
           <div className="row align-items-center">
             <div className="col-lg-6">
               <div className='hero-section-content'>
-                <h1 className='sr-init sr-visible'>Unleash Your <br /> Star with</h1>
+                <h1 className='sr-init sr-visible'>Astrologer in Jaipur</h1>
                 <h3 className='subheading sr-init sr-visible'>Surbhi A Gupta</h3>
                 <p className="lead mb-4">
                   A trusted astrologer with 35 years of experience, using the wisdom of the stars to guide people toward clarity, balance, and purpose.

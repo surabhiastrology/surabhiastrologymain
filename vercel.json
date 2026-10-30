@@ -1,3 +1,28 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "rewrites": [
+    { "source": "/about", "destination": "/index.html" },
+    { "source": "/services", "destination": "/index.html" },
+    { "source": "/contact", "destination": "/index.html" },
+    { "source": "/gallery", "destination": "/index.html" },
+    { "source": "/predictions", "destination": "/index.html" },
+    { "source": "/awards", "destination": "/index.html" },
+    { "source": "/celebrities", "destination": "/index.html" },
+    { "source": "/narendra-modi", "destination": "/index.html" },
+    { "source": "/horoscopes", "destination": "/index.html" },
+    { "source": "/numerology", "destination": "/index.html" },
+    { "source": "/signature", "destination": "/index.html" },
+    { "source": "/vaastu", "destination": "/index.html" },
+    { "source": "/pyramid-therapy", "destination": "/index.html" },
+    { "source": "/baby-name", "destination": "/index.html" },
+    { "source": "/consultation", "destination": "/index.html" },
+    { "source": "/kundli", "destination": "/index.html" },
+    { "source": "/couple-kundli", "destination": "/index.html" },
+    { "source": "/numerology-report", "destination": "/index.html" },
+    { "source": "/webinar", "destination": "/index.html" },
+    { "source": "/gemstones", "destination": "/index.html" },
+    { "source": "/baby-report", "destination": "/index.html" },
+    { "source": "/privacy-policy", "destination": "/index.html" },
+    { "source": "/terms-conditions", "destination": "/index.html" },
+    { "source": "/refund-policy", "destination": "/index.html" }
+  ]
 }

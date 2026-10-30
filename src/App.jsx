@@ -24,8 +24,10 @@ import BabyReportPage from './pages/BabyReportPage';
 import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
 import TermsPage from './pages/TermsPage';
 import RefundPolicyPage from './pages/RefundPolicyPage';
+import NotFoundPage from './pages/NotFoundPage';
 import ScrollToTop from './components/ScrollToTop';
 import ScrollReveal from './components/ScrollReveal';
+import RouteSeo from './components/RouteSeo';
 import './assets/css/style.css';
 import './assets/css/responsive.css';
 import './assets/js/bootstrap.bundle.min.js';
@@ -33,6 +35,7 @@ import './assets/js/bootstrap.bundle.min.js';
 function App() {
   return (
     <Router>
+      <RouteSeo />
       <ScrollToTop />
       <ScrollReveal />
       <Routes>
@@ -61,6 +64,7 @@ function App() {
         <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
         <Route path="/terms-conditions" element={<TermsPage />} />
         <Route path="/refund-policy" element={<RefundPolicyPage />} />
+        <Route path="*" element={<NotFoundPage />} />
       </Routes>
       
       {/* Fixed WhatsApp Floating Button */}
