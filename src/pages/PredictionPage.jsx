@@ -10,6 +10,11 @@ import Footer from '../components/Footer';
 const PredictionPage = () => {
 
   const predictions = [
+    // JAGS 2026 media coverage and Guest of Honour appearance (27 October 2026)
+    { image: "/assets/images/media-coverage/jags-2026-guest-of-honour-media-coverage.jpg", title: "JAGS 2026 — Surbhi A Gupta as Guest of Honour", date: "27 October 2026" },
+    { image: "/assets/images/media-coverage/jags-2026-dainik-bhaskar-media-coverage.jpg", title: "JAGS 2026 — Dainik Bhaskar Media Coverage", date: "27 October 2026" },
+    { image: "/assets/images/media-coverage/jags-2026-jaipur-newspaper-media-coverage.jpg", title: "JAGS 2026 — Jaipur Newspaper Coverage", date: "27 October 2026" },
+    { image: "/assets/images/media-coverage/jags-2026-gemstone-show-media-coverage.jpg", title: "JAGS 2026 — Gemstone Show Media Coverage", date: "27 October 2026" },
     // PM Modi Predictions (2006)
     { image: "/assets/images/predictions/pm-modi-prediction-2006.jpg", title: "PM Modi Prediction", date: "2006" },
     { image: "/assets/images/predictions/pm-modi-prediction-2006-0.jpg", title: "PM Modi Prediction", date: "2006" },
@@ -85,14 +90,14 @@ const PredictionPage = () => {
       <div className="container">
 
         <div className="text-center mb-5">
-          <h2 className="section-title">Astrological Predictions</h2>
-          <p className="section-subtitle">A glimpse into the cosmic insights and life-changing predictions shared with seekers across the world.</p>
+          <h2 className="section-title">Predictions & Media Coverage</h2>
+          <p className="section-subtitle">Astrological predictions, press coverage, and media appearances featuring Surbhi A Gupta.</p>
         </div>
 
         <div className="row">
 
           {predictions.map((item, index) => (
-            <div className="col-lg-4 col-6 mb-4" key={index}>
+            <div className={`${index < 4 ? 'col-lg-3' : 'col-lg-4'} col-6 mb-4`} key={index}>
               <div className="gallery-box" onClick={() => openLightbox(index)}>
                 <img src={item.image} alt={item.title} />
                 <div className="gallery-box-info">
